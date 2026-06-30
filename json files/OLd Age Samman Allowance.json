@@ -1,0 +1,26 @@
+{
+    "scheme_name": "OLD AGE SAMMAN ALLOWANCE SCHEME",
+    "state": "Haryana",
+    "department": "",
+    "category": "Senior Citizen Welfare",
+    "description": "This is a State scheme providing a monthly allowance to senior citizens who are domicile and resident of Haryana, aged 60 years and above, and meet specific income and other eligibility criteria.",
+    "eligibility": {
+        "minimum_age": 60,
+        "maximum_age": null,
+        "gender": "",
+        "income_limit": "₹ 2,00,000 per annum (combined income of applicant and spouse)",
+        "occupation": "",
+        "residency": "Domicile and resident of Haryana State",
+        "other_conditions": [
+            "Applicant must not be receiving pension from any Government or Local/Statutory Body or any organization substantially financed by any Government or Local/Statutory Body. Pension includes income from Provident Funds, Annuities from commercial banks, financial institutions, or insurance."
+        ]
+    },
+    "required_documents": [],
+    "benefits": {
+        "type": "Monetary Allowance",
+        "amount": "₹ 1,800 per month",
+        "description": "A monthly financial allowance provided to eligible senior citizens."
+    },
+    "application_process": [],
+    "official_website": ""
+}

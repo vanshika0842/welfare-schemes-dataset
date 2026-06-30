@@ -1,0 +1,28 @@
+
+{
+    "scheme_name": "ESTABLISHMENT OF SENIOR CITIZENS CLUB IN ALL DISTRICT URBAN ESTATES OF HARYANA",
+    "state": "Haryana",
+    "department": "Directorate of Social Justice & Empowerment, Haryana",
+    "category": "Senior Citizen Welfare",
+    "description": "A scheme launched in 2008-09 by the Haryana Government to establish Senior Citizens Clubs in all District Urban Estates of Haryana. The scheme provides grants-in-aid to registered societies, headed by Deputy Commissioners, for this purpose. The buildings for these clubs are constructed by the Haryana Urban Development Authority (HUDA). As of the last update, 14 centers/clubs have been set up.",
+    "eligibility": {
+        "minimum_age": null,
+        "maximum_age": null,
+        "gender": "",
+        "income_limit": "",
+        "occupation": "",
+        "residency": "Urban Estates of Haryana (for club users)",
+        "other_conditions": [
+            "Scheme aims to benefit senior citizens by providing club facilities.",
+            "Grants are sanctioned to registered societies headed by Deputy Commissioners (for club establishment)."
+        ]
+    },
+    "required_documents": [],
+    "benefits": {
+        "type": "Financial Grant for Infrastructure",
+        "amount": "",
+        "description": "Grants-in-aid are provided to registered societies for the establishment and construction of Senior Citizen Clubs. HUDA constructs the buildings."
+    },
+    "application_process": [],
+    "official_website": "https://socialjusticehry.gov.in/services-schemes/senior-citizens-welfare/establishment-of-senior-citizens-club-in-all-district-urban-estates-of-haryana/"
+}

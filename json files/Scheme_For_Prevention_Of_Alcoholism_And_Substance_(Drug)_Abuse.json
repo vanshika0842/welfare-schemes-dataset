@@ -1,0 +1,30 @@
+{
+    "scheme_name": "Scheme For Prevention Of Alcoholism And Substance (Drug) Abuse",
+    "state": "Haryana",
+    "department": "Directorate of Social Justice and Empowerment",
+    "category": "Drug De-addiction & Rehabilitation",
+    "description": "This scheme aims to eradicate drug addiction in Haryana by establishing and regulating de-addiction centers under the Haryana De-addiction Centres Rules, 2010. It supports the operation of licensed de-addiction centers run by voluntary organizations and the Health Department. The scheme also includes a 'State Award Scheme' to recognize and encourage individuals and institutions providing outstanding services in the prevention of alcoholism and substance abuse and the rehabilitation of its victims. Additionally, it encompasses various programs such as the State Action Plan for Drug Demand Reduction, awareness generation, capacity building, and infrastructure development for de-addiction-cum-rehabilitation centers.",
+    "eligibility": {
+        "minimum_age": null,
+        "maximum_age": null,
+        "gender": "",
+        "income_limit": "",
+        "occupation": "",
+        "residency": "Haryana State (implied for both services and awards)",
+        "other_conditions": [
+            "For individuals seeking de-addiction and rehabilitation services: Must be suffering from alcoholism or substance abuse (no specific age, gender, or income limits are mentioned for beneficiaries seeking services).",
+            "For the State Award Scheme (recognizing outstanding services in prevention and rehabilitation): Eligibility categories include Best Drug De-Addiction Centre, Best Panchayati Raj Institution, Best Municipal Body, Best School, Best College, Best Curative Campaign, Best awareness Campaign, Outstanding individual achievement (professional), and Outstanding individual achievement (non-professional)."
+        ]
+    },
+    "required_documents": [],
+    "benefits": {
+        "type": "Service; Recognition",
+        "amount": "",
+        "description": "The primary benefit for individuals is access to Drug De-addiction Centres for treatment and rehabilitation from alcoholism and substance abuse. For institutions and individuals demonstrating outstanding services in prevention and rehabilitation, the scheme offers State Awards as a form of recognition and encouragement."
+    },
+    "application_process": [
+        "For de-addiction centers: Must obtain a license under Rule-6 of the Haryana De-addiction Centres Rules, 2010, to operate in the State of Haryana.",
+        "For individuals seeking services or applying for awards: The specific application process is not explicitly detailed in the provided text."
+    ],
+    "official_website": "https://socialjustice.haryana.gov.in/"
+}

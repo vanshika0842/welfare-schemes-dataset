@@ -1,0 +1,24 @@
+{
+    "scheme_name": "",
+    "state": "",
+    "department": "",
+    "category": "",
+    "description": "",
+    "eligibility": {
+        "minimum_age": null,
+        "maximum_age": null,
+        "gender": "",
+        "income_limit": "",
+        "occupation": "",
+        "residency": "",
+        "other_conditions": []
+    },
+    "required_documents": [],
+    "benefits": {
+        "type": "",
+        "amount": "",
+        "description": ""
+    },
+    "application_process": [],
+    "official_website": ""
+}

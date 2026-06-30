@@ -1,0 +1,26 @@
+{
+    "scheme_name": "Post Matric Scholarship Scheme for SC students",
+    "state": "Haryana",
+    "department": "Social Justice, Empowerment, Welfare of Scheduled Castes and Backward Classes and Antyodaya Department (SEWA)",
+    "category": "Educational",
+    "description": "The Post Matric Scholarship Scheme provides financial assistance and fee reimbursement to Scheduled Caste students pursuing Post-Matric to Post-Graduate studies. The scholarship amounts range from Rs. 230/- to Rs. 1200/- per month, and compulsory non-refundable fees are also reimbursed.",
+    "eligibility": {
+        "minimum_age": null,
+        "maximum_age": null,
+        "gender": "",
+        "income_limit": "Less than Rs. 2.50 lakh per annum for parents/guardians",
+        "occupation": "",
+        "residency": "Domicile of Haryana",
+        "other_conditions": [
+            "Must belong to Scheduled Caste"
+        ]
+    },
+    "required_documents": [],
+    "benefits": {
+        "type": "Financial, Educational",
+        "amount": "Scholarship ranging from Rs. 230/- to Rs. 1200/- p.m. and reimbursement of compulsory non-refundable fees",
+        "description": "Monthly scholarship varying from Rs. 230/- to Rs. 1200/- for students enrolled in Post-Matric to Post-Graduate courses, coupled with reimbursement of compulsory non-refundable fees."
+    },
+    "application_process": [],
+    "official_website": "https://haryana.gov.in"
+}

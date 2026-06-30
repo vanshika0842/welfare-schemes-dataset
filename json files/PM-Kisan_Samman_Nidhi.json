@@ -1,0 +1,43 @@
+{
+    "scheme_name": "PM-Kisan Samman Nidhi",
+    "state": "National",
+    "department": "Department of Agriculture and Farmers Welfare, Ministry of Agriculture and Farmers Welfare",
+    "category": "Agriculture, Income Support",
+    "description": "PM-KISAN is a Central Sector scheme, fully funded by the Government of India, operational from December 1, 2018. It provides income support of ₹6,000 per year, delivered in three equal installments, directly to the bank accounts of all eligible land-holding farmer families. State Governments and UT administrations are responsible for identifying the eligible farmer families.",
+    "eligibility": {
+        "minimum_age": null,
+        "maximum_age": null,
+        "gender": "Families (Husband, Wife, and Minor Children)",
+        "income_limit": "Not specified directly, but excludes individuals/families of higher economic status (e.g., income tax payers, high-pension retirees).",
+        "occupation": "Land-holding farmer families",
+        "residency": "Residents of India, identified by State Governments and UT administrations.",
+        "other_conditions": [
+            "Family defined as husband, wife, and minor children.",
+            "eKYC is mandatory for registered farmers.",
+            "Must not be an Institutional Land holder.",
+            "Must not be a former or present holder of constitutional posts, minister, MP/MLA/MLC, Mayor, or Chairperson of District Panchayat.",
+            "Must not be a serving or retired officer/employee of Central/State Government, PSEs, or Local Bodies (excluding Multi Tasking Staff /Class IV/Group D employees).",
+            "Must not be a superannuated/retired pensioner receiving a monthly pension of ₹10,000 or more (excluding Multi Tasking Staff / Class IV/Group D employees).",
+            "Must not have paid Income Tax in the last assessment year.",
+            "Must not be a registered professional like a Doctor, Engineer, Lawyer, Chartered Accountant, or Architect carrying out their profession.",
+            "Only one member per family should receive benefits (e.g., not both husband and wife)."
+        ]
+    },
+    "required_documents": [
+        "Documents for eKYC (e.g., Aadhar for OTP or biometric verification)",
+        "Documents proving land ownership/land records",
+        "Bank account details for direct fund transfer"
+    ],
+    "benefits": {
+        "type": "Income Support",
+        "amount": "₹6,000 per year",
+        "description": "Provided in three equal installments of ₹2,000 each, directly transferred to the bank accounts of beneficiaries."
+    },
+    "application_process": [
+        "New Farmer Registration can be done through the PM-KISAN Portal.",
+        "State Governments and UT administrations identify eligible farmer families.",
+        "eKYC is mandatory and can be completed via OTP-based eKYC on the PMKISAN Portal or biometric-based eKYC at nearest CSC centres.",
+        "Applicants can check their status using 'Know Your Status' on the PM KISAN website/mobile app or Kisan eMitra chatbot."
+    ],
+    "official_website": "https://pmkisan.gov.in/"
+}

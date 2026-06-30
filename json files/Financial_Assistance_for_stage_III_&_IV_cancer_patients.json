@@ -1,0 +1,30 @@
+{
+    "scheme_name": "Financial Assistance for stage III & IV cancer patients",
+    "state": "Haryana",
+    "department": "Directorate of Social Justice and Empowerment",
+    "category": "Social Security",
+    "description": "This scheme provides monthly financial assistance/pension to stage III & IV cancer patients across Haryana. The assistance is in addition to any benefits availed under other Social Security Pension schemes. It is applicable to all age groups.",
+    "eligibility": {
+        "minimum_age": null,
+        "maximum_age": null,
+        "gender": "",
+        "income_limit": "Less than Rs. 3 lakh per annum (excluding other Social Security Pension Schemes)",
+        "occupation": "",
+        "residency": "Bonafide Resident of Haryana",
+        "other_conditions": [
+            "Citizen of India",
+            "Applicant should have Parivar Pehchan Patar (PPP)- Family ID",
+            "Must be a stage III or IV cancer patient"
+        ]
+    },
+    "required_documents": [
+        "Parivar Pehchan Patar (PPP) - Family ID"
+    ],
+    "benefits": {
+        "type": "Financial Assistance / Pension",
+        "amount": "Monthly assistance (specific amount not mentioned)",
+        "description": "Monthly financial assistance/pension to stage III & IV cancer patients."
+    },
+    "application_process": [],
+    "official_website": "https://socialjusticehry.gov.in"
+}

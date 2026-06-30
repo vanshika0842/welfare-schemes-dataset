@@ -1,0 +1,31 @@
+{
+    "scheme_name": "Janani Suraksha Yojana (JSY)",
+    "state": "All states and Union Territories (UTs) of India",
+    "department": "National Health Mission, Ministry of Health & Family Welfare, Government of India",
+    "category": "Maternal Health",
+    "description": "Janani Suraksha Yojana (JSY) is a safe motherhood intervention under the National Health Mission, launched on 12 April 2005. Its primary objective is to reduce maternal and neonatal mortality by promoting institutional delivery among poor pregnant women. It is a centrally sponsored scheme that integrates cash assistance with delivery and post-delivery care. The scheme categorizes states into Low Performing States (LPS) and High Performing States (HPS) based on institutional delivery rates, with special focus on LPS.",
+    "eligibility": {
+        "minimum_age": null,
+        "maximum_age": null,
+        "gender": "Female",
+        "income_limit": "Poor pregnant women, specifically BPL (Below Poverty Line) families in HPS and accredited private institutions for both LPS and HPS.",
+        "occupation": null,
+        "residency": "All states and Union Territories (UTs) of India, with specific conditions based on state performance category (LPS/HPS).",
+        "other_conditions": [
+            "Must be a pregnant woman.",
+            "For Low Performing States (LPS): All pregnant women delivering in government health centres (Sub Centers, Primary Health Centers, Community Health Centers, First Referral Units, general wards of district or state hospitals).",
+            "For High Performing States (HPS): All BPL/Scheduled Caste/Scheduled Tribe (SC/ST) women delivering in a government health centre (Sub Centers, Primary Health Centers, Community Health Centers, First Referral Units, general wards of district or state hospitals).",
+            "For both LPS & HPS: BPL/SC/ST women delivering in accredited private institutions."
+        ]
+    },
+    "required_documents": [],
+    "benefits": {
+        "type": "Cash Assistance",
+        "amount": "Varies by state category and area:\n  - Low Performing States (LPS) Rural: Mother's package Rs. 1400, ASHA's package Rs. 600 (Total Rs. 2000).\n  - Low Performing States (LPS) Urban: Mother's package Rs. 1000, ASHA's package Rs. 400 (Total Rs. 1400).\n  - High Performing States (HPS) Rural: Mother's package Rs. 700, ASHA's package Rs. 600 (Total Rs. 1300).\n  - High Performing States (HPS) Urban: Mother's package Rs. 600, ASHA's package Rs. 400 (Total Rs. 1000).",
+        "description": "Cash assistance provided to pregnant women for promoting institutional delivery and post-delivery care. A separate package is also provided to Accredited Social Health Activists (ASHA) for facilitating the process, which includes components for Antenatal Care (ANC) and facilitating institutional delivery."
+    },
+    "application_process": [
+        "The Yojana identifies Accredited Social Health Activist (ASHA) as an effective link between the government and pregnant women, implying ASHAs assist in the application and facilitation of benefits."
+    ],
+    "official_website": "https://nhm.gov.in/index1.php?lang=1&level=3&lid=440"
+}

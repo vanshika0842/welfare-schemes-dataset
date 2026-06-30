@@ -1,0 +1,61 @@
+{
+    "scheme_name": "Educated Youth Allowance and Honorarium Scheme - 2016 (Saksham Yuva Scheme)",
+    "state": "Haryana",
+    "department": "Department of Employment, Government of Haryana",
+    "category": "Youth Employment Support, Skill Development, and Unemployment Allowance",
+    "description": "The 'Educated Youth Allowance and Honorarium Scheme - 2016' (popularly known as Saksham Yuva Scheme) by the Haryana Government provides monthly Unemployment Allowance to educated unemployed youth and Honorarium for up to 100 hours of honorary assignment per month in various government departments and private enterprises. It also supports skill up-gradation to enhance employability and self-employment opportunities for eligible youth.",
+    "eligibility": {
+        "minimum_age": 18,
+        "maximum_age": 35,
+        "gender": "Both",
+        "income_limit": "Annual family income not exceeding Rs. 3,00,000 (Three Lakhs) from all sources.",
+        "occupation": "Unemployed (not in public/private sector/quasi-government or self-employment), Not an employee dismissed from Government Service, Not a regular student under a full-time course.",
+        "residency": "Domicile of Haryana State.",
+        "other_conditions": [
+            "Applicant must be registered in the Live Register of any Employment Exchange in the State. For Unemployment Allowance, 10+2/Graduate applicants should be registered for a minimum of 3 years as on 1st November of a year, or registered on the date of application.",
+            "Educational Qualifications: Must hold 10+2 or equivalent, Graduate, or Post-graduate degree from a Board/University recognized by the Haryana Government (specific conditions apply for regular courses, and institutions located in Haryana, UT Chandigarh, NCT Delhi, or Punjabi University, Patiala).",
+            "For 10+2 qualification, must have passed the examination as a regular student from any recognized school affiliated to Board of School Education Haryana (Bhiwani), Central Board of School Education (CBSE) Delhi, or Indian Certificate of Secondary Education (ICSE) Board Delhi, situated in Haryana and UT Chandigarh only. Not through correspondence/National Open School.",
+            "For Unemployment Allowance, applicant's age should be between 21 to 35 years.",
+            "For Honorarium, applicant's age should be between 18 to 35 years for 10+2 qualified applicants, and between 21 to 35 years for graduate/post-graduate qualified applicants.",
+            "Must furnish a self-attested declaration confirming: a functional toilet in the house; no pending dues payable to/defaulter of the Power Department or its companies; no defaulter of any Co-operative Bank; no encroachment on public/Panchayat land by any family member; no defaulter of house tax payable to an Urban Local Body.",
+            "Must attend scheduled skill training programs when nominated; failure to attend leads to suspension or removal from the scheme.",
+            "Must not refuse any job offer with a monthly emolument equal to or greater than twice the monthly honorarium (i.e., Rs. 12,000), otherwise will be removed from the scheme.",
+            "The honorarium benefit is paid for a maximum period of 3 years (36 months) or until the applicant attains 35 years of age, whichever is earlier."
+        ]
+    },
+    "required_documents": [
+        "Proof of Haryana Domicile",
+        "Educational Qualification Certificates (10+2, Graduate, Post-graduate, or equivalent)",
+        "Employment Exchange Registration Proof",
+        "Aadhaar Number",
+        "Family Income Certificate",
+        "Self-Attested Declaration (as per Annexure-II of the scheme document)"
+    ],
+    "benefits": {
+        "type": "Financial Assistance (Unemployment Allowance & Honorarium)",
+        "amount": {
+            "unemployment_allowance_per_month": {
+                "Matriculation (for old scheme beneficiaries)": "Rs. 100",
+                "10+2 or equivalent": "Rs. 900",
+                "Graduates or equivalent": "Rs. 1,500",
+                "Post-Graduates or equivalent": "Rs. 3,000"
+            },
+            "honorarium_per_month": "Up to Rs. 6,000 for up to 100 hours of honorary assignment.",
+            "combined_monthly_benefit": {
+                "10+2 qualified (Allowance + Honorarium)": "Rs. 6,900",
+                "Graduate/Post-Graduate qualified (Allowance + Honorarium)": "Rs. 7,500"
+            }
+        },
+        "description": "Provides a monthly unemployment allowance to eligible educated unemployed youth. Additionally, an honorarium is paid for up to 100 hours of honorary assignments in government or private sectors, aiming at skill development and enabling employment. The cost of travel for Saksham Yuva deployed for field work by indenting departments is reimbursed by the concerned department."
+    },
+    "application_process": [
+        "Online registration is required through the official scheme portal (https://hreyahs.gov.in).",
+        "Applicants must select five preferential work options and a district of choice at the time of online registration.",
+        "A self-attested declaration form with specified conditions must be furnished.",
+        "The credentials of the applicant are verified by the Controlling Officer of the Employment Exchange.",
+        "Honorary assignments are allotted by the Deputy Commissioner, coordinating with indenting departments, based on a seniority list generated district-wise.",
+        "Mandatory participation in skill training programs is required for those eligible applicants not engaged in honorary assignments.",
+        "A grievance redressal mechanism is available, involving the Controlling Officer, First Appellate Authority (concerned ADC), and Second Appellate Authority (Deputy Commissioner) for addressing applicant concerns."
+    ],
+    "official_website": "https://hreyahs.gov.in"
+}

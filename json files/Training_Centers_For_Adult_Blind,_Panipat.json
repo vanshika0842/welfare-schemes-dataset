@@ -1,0 +1,26 @@
+{
+    "scheme_name": "Training Centers For Adult Blind, Panipat",
+    "state": "Haryana",
+    "department": "Directorate of Social Justice & Empowerment",
+    "category": "Welfare of Persons with Disabilities",
+    "description": "The scheme, started in 1964, provides vocational training and computer training for adult blind individuals. The training center aims to equip visually impaired adults with skills for self-sufficiency.",
+    "eligibility": {
+        "minimum_age": 18,
+        "maximum_age": 45,
+        "gender": "",
+        "income_limit": "",
+        "occupation": "",
+        "residency": "Panipat, Haryana",
+        "other_conditions": [
+            "Must be an Adult Blind individual"
+        ]
+    },
+    "required_documents": [],
+    "benefits": {
+        "type": "Vocational Training",
+        "amount": "",
+        "description": "Vocational training is provided in trades such as caning of chairs, weaving, candle making, and music. A computer training cell has also been established to provide computer skills."
+    },
+    "application_process": [],
+    "official_website": "https://socialjusticehry.gov.in"
+}

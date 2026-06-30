@@ -1,0 +1,32 @@
+{
+    "scheme_name": "Samarth Vriddh SEWA Ashram Scheme, 2024",
+    "state": "Haryana",
+    "department": "Directorate of Social Justice and Empowerment",
+    "category": "Senior Citizen Welfare",
+    "description": "The scheme aims to improve the quality of life of senior citizens who are residents of Haryana by providing secure and comfortable living spaces, promoting independence through assistance with daily activities, offering medical care and nursing support, organizing recreational activities and social events to prevent isolation, and guiding them in learning new skills to foster self-confidence and self-reliance.",
+    "eligibility": {
+        "minimum_age": 60,
+        "maximum_age": null,
+        "gender": "Any",
+        "income_limit": null,
+        "occupation": null,
+        "residency": "Permanent resident of Haryana",
+        "other_conditions": [
+            "Must be in possession of Parivar Pehchan Patra (PPP) ID"
+        ]
+    },
+    "required_documents": [
+        "Duly filled application form",
+        "Parivar Pehchan Patra (PPP) ID"
+    ],
+    "benefits": {
+        "type": "Services (Residential Care)",
+        "amount": null,
+        "description": "Secure and comfortable living space, assistance with daily activities (bathing, grooming, medication management), medical care and nursing support for chronic illnesses or disabilities, recreational activities, social events, companionship, and guidance for skill development."
+    },
+    "application_process": [
+        "Eligible senior citizens must submit a duly filled application form along with their Parivar Pehchan Patra (PPP) ID to the Implementing Agency.",
+        "No admission fees shall be charged with the application form for admission in the old age homes."
+    ],
+    "official_website": "https://socialjustice.haryana.gov.in/"
+}

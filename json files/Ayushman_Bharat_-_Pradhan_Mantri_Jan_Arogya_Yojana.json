@@ -1,0 +1,48 @@
+{
+    "scheme_name": "Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana",
+    "state": "India",
+    "department": "Ministry Of Health & Family Welfare (National Health Authority)",
+    "category": "Health, Insurance",
+    "description": "The scheme aims to provide cashless hospitalization coverage of ₹5,00,000 per family per year to poor and vulnerable families for secondary and tertiary healthcare services. Launched on 23rd September 2018, it adopts a continuum of care approach, comprising Health and Wellness Centres (HWCs) for comprehensive primary healthcare and Pradhan Mantri Jan Arogya Yojana (PM-JAY) for cashless health insurance coverage.",
+    "eligibility": {
+        "minimum_age": null,
+        "maximum_age": null,
+        "gender": "No restriction",
+        "income_limit": "Up to ₹10,000 monthly income (as those above are excluded)",
+        "occupation": "Rural: Landless households deriving a major part of their income from manual casual labour, Manual scavenger families. Urban: Ragpicker, Beggar, Domestic worker, Street vendor/Cobbler/Hawker/Other service provider working on streets, Construction worker/Plumber/Mason/Labour/Painter/Welder/Security guard/Coolie and other head-load worker, Sweeper/Sanitation worker/Mali, Home-based worker/Artisan/Handicrafts worker/Tailor, Transport worker/Driver/Conductor/Helper to drivers and conductors/Cart puller/Rickshaw puller, Shop worker/Assistant/Peon in small establishment/Helper/Delivery assistant/Attendant/Waiter, Electrician/Mechanic/Assembler/Repair worker, Washer-man/Chowkidar.",
+        "residency": "India (Nationwide portability)",
+        "other_conditions": [
+            "No restriction on family size.",
+            "PM-JAY is an entitlement-based mission; no enrollment process. Families are identified by the government based on deprivation and occupational criteria using the SECC database.",
+            "Active RSBY cardholders as of 28 February 2018 are covered.",
+            "Rural Beneficiaries (must fall into at least one of these deprivation criteria OR be automatically included): Only one room with kucha walls and kucha roof; No adult member between ages 16 to 59; Households with no adult male member between ages 16 to 59; Disabled member and no able-bodied adult member; SC/ST households; Landless households deriving a major part of their income from manual casual labour.",
+            "Automatically included (Rural): Households without shelter; Destitute/living on alms; Manual scavenger families; Primitive tribal groups; Legally released bonded labour.",
+            "Exclusions: Own a two, three, or four-wheeler or a motorized fishing boat; Own mechanized farming equipment; Have Kisan cards with a credit limit of ₹50,000/-; Employed by the government; Work in government-managed non-agricultural enterprises; Own refrigerators and landlines; Have decent, solidly built houses; Own 5 acres or more of agricultural land."
+        ]
+    },
+    "required_documents": [
+        "Age & Identity Proof (Aadhaar Card / PAN Card)",
+        "Proof of Address",
+        "Contact details (Mobile, e-mail)",
+        "Caste Certificate",
+        "Income Certificate",
+        "Document Proof of the Current Status of the Family (Joint or Nuclear)",
+        "Ration Card or an alternative family ID"
+    ],
+    "benefits": {
+        "type": "Health Insurance Coverage",
+        "amount": "₹5,00,000 per family per year",
+        "description": "Cashless coverage up to ₹5,00,000/- per family per year for secondary and tertiary hospitalization. Covers consultation, medicines, diagnostics, surgery, ICU, implants, accommodation, and food. Includes 3 days pre-hospitalization and 15 days post-hospitalization expenses, and complications arising during treatment. Covers all pre-existing diseases from day one. Benefits are available across India in empanelled hospitals (nationwide portability). Covers approximately 1,929 medical procedures. Newborn child can be provided treatment and added into beneficiary family after providing necessary documents."
+    },
+    "application_process": [
+        "PM-JAY is an entitlement based mission, not an enrollment process. Families identified by the government based on SECC database are entitled.",
+        "To get a PMJAY e-card, potential beneficiaries must visit a hospital or Community Service Centre (CSC) for identification.",
+        "Step 1: Submit PM letter/RSBY URN/RC Number/Mobile Number to an Arogya Mitra, who searches the available list of beneficiaries.",
+        "Step 2: Arogya Mitra searches for the potential beneficiary in the BIS Application (entitled SECC, RSBY, State Health Scheme, Additional Data Collection Drive databases).",
+        "Step 3: Individual Identification is carried out if the name is found. Documents like Aadhaar or any government ID and a Ration Card or an alternative family ID are required to validate details. Scanned documents are uploaded.",
+        "Step 4: Family Identification is done through the ration card. Scanned documents are uploaded. The Arogya Mitra then submits individual and family records to the trust/insurance company for approval.",
+        "Step 5: Approval or Rejection by the Health insurance company/trust. Recommended rejections are finally verified for approval or rejection by the State Health Agency (SHA).",
+        "Step 6: E-card Issuance upon approval by SHA/insurance company/trust."
+    ],
+    "official_website": "https://myscheme.gov.in/schemes/ab-pmjay"
+}

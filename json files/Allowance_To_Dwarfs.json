@@ -1,0 +1,30 @@
+{
+    "scheme_name": "Allowance To Dwarfs",
+    "state": "Haryana",
+    "department": "Directorate of Social Justice and Empowerment, Haryana",
+    "category": "Welfare of Persons with Disabilities",
+    "description": "A welfare scheme providing monthly financial assistance to dwarf individuals residing in Haryana. This allowance aims to support male persons with a height of 3 feet 8 inches or less and female persons with a height of 3 feet 3 inches or less, which is considered equivalent to 60% handicapped. The scheme was implemented effective June 1, 2006.",
+    "eligibility": {
+        "minimum_age": 18,
+        "maximum_age": null,
+        "gender": "",
+        "income_limit": "",
+        "occupation": "",
+        "residency": "Domicile of Haryana State and residing in Haryana for the last one year at the time of application submission.",
+        "other_conditions": [
+            "Male applicant must have a height of 3 feet 8 inches or less.",
+            "Female applicant must have a height of 3 feet 3 inches or less.",
+            "Must submit a certificate from the Civil Surgeon in support of being a Dwarf."
+        ]
+    },
+    "required_documents": [
+        "Certificate from the Civil Surgeon in support of being a Dwarf."
+    ],
+    "benefits": {
+        "type": "Financial Assistance",
+        "amount": "Rs. 3000 per month",
+        "description": "A monthly allowance of Rs. 3000 per beneficiary, effective from January 1, 2024. The allowance has been periodically increased since its inception."
+    },
+    "application_process": [],
+    "official_website": "https://socialjusticehry.gov.in/"
+}

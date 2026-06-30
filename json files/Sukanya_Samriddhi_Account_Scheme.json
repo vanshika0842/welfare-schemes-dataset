@@ -1,0 +1,33 @@
+{
+    "scheme_name": "Sukanya Samriddhi Account Scheme",
+    "state": "National",
+    "department": "Ministry of Finance",
+    "category": "Savings Scheme",
+    "description": "The Sukanya Samriddhi Account Scheme is a government-backed savings scheme in India aimed at encouraging parents to build a fund for the future education and marriage expenses of their girl child. The account allows for deposits from ₹ 250 to ₹ 1.5 Lakh in a financial year, offers tax benefits under Section 80C, and tax-exempt interest under Section 10 of the Income Tax Act.",
+    "eligibility": {
+        "minimum_age": 0,
+        "maximum_age": 10,
+        "gender": "Female",
+        "income_limit": "Not specified",
+        "occupation": "Not specified",
+        "residency": "Indian Resident (implied by 'anywhere in India')",
+        "other_conditions": [
+            "Account can be opened in the name of a girl child till she attains the age of 10 years.",
+            "Only one account can be opened in the name of a girl child."
+        ]
+    },
+    "required_documents": [
+        "Scheme Forms (linked on website, specific documents not listed)"
+    ],
+    "benefits": {
+        "type": "Financial (Savings & Tax Benefits)",
+        "amount": "Deposits minimum ₹ 250/- and maximum ₹ 1.5 Lakh in a financial year. Interest earned is tax-free.",
+        "description": "Provides a savings avenue for a girl child's future. Deposits qualify for deduction under Sec.80-C of I.T.Act. Interest earned in the account is free from Income Tax under Section -10 of I.T.Act. Funds can be withdrawn for higher education expenses and the account can be prematurely closed for the girl child's marriage after attaining 18 years."
+    },
+    "application_process": [
+        "Account can be opened in Post offices.",
+        "Account can be opened in authorised banks.",
+        "Application requires filling out scheme forms."
+    ],
+    "official_website": "https://nsiindia.gov.in/AboutNSI/Sukanya_Samriddhi_Account_Scheme"
+}

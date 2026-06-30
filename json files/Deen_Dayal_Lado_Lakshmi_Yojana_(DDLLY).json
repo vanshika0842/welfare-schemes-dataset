@@ -1,0 +1,28 @@
+{
+    "scheme_name": "Deen Dayal Lado Lakshmi Yojana (DDLLY)",
+    "state": "Haryana",
+    "department": "Directorate of Social Justice and Empowerment",
+    "category": "Women Welfare",
+    "description": "The aim of Deen Dayal Lado Lakshmi Yojana (DDLLY) is to promote women empowerment by strengthening financial independence and providing social security, thereby fostering their overall well-being and societal participation.",
+    "eligibility": {
+        "minimum_age": 23,
+        "maximum_age": null,
+        "gender": "Female",
+        "income_limit": "Not more than Rs. 1.00 lakh per annum (as per Family Information Database Repository - FIDR)",
+        "occupation": "",
+        "residency": "Resident of Haryana for the last 15 years or more at the time of application. (Includes women married into Haryana from another state if their husband meets the residency criteria.)",
+        "other_conditions": [
+            "There is no restriction on the number of eligible women in a family who can avail benefit of this scheme.",
+            "Not eligible if already receiving financial assistance under specific Social Security Financial Assistance schemes including: Old Age Samman Allowance Scheme, Financial Assistance to Widows and Destitute Women Rules, The Haryana Divyang Financial Assistance Rules, 2025, Ladli Social Security Allowance, Financial Assistance to Kashmiri Migrant Families, Haryana Allowance To Dwarf, Financial Assistance to Women and Girl Acid Attack Victims, Financial Assistance to Widower and Unmarried Persons Scheme, 2023, Haryana Gaurav Samman Scheme for the Padma Awardees, or any other such schemes notified by the Government from time-to-time.",
+            "Benefits under this scheme can be availed in addition to financial assistance for stage III and IV Cancer patients, persons suffering from Rare Diseases, Person suffering from Haemophilia, Thalassemia and Sickle Cell Anemia or any other such schemes notified by the Government from time-to-time."
+        ]
+    },
+    "required_documents": [],
+    "benefits": {
+        "type": "Financial Assistance",
+        "amount": "Rs. 2100/- per month",
+        "description": "The benefit under the scheme shall be Rs. 2100/- per month, for every eligible woman, unless the beneficiary voluntarily chooses to take a lesser amount."
+    },
+    "application_process": [],
+    "official_website": ""
+}

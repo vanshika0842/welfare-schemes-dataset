@@ -1,0 +1,40 @@
+{
+    "scheme_name": "Divyang Pension Scheme",
+    "state": "Haryana",
+    "department": "Social Justice and Empowerment",
+    "category": "Pension",
+    "description": "This scheme provides a monthly financial pension to eligible individuals with disabilities (Divyang) in Haryana. The aim is to support those aged 18 years or above, who are residents of Haryana, have a minimum 60% disability, and whose annual income does not exceed the minimum wages for unskilled labor, provided they are not financially supported by close relatives.",
+    "eligibility": {
+        "minimum_age": 18,
+        "maximum_age": null,
+        "gender": "Male/Female",
+        "income_limit": "Annual income from all sources is not more than minimum wages of unskilled Labour as notified by Labour Department and circulated by department on year to year basis.",
+        "occupation": null,
+        "residency": "Domicile of Haryana and residing in Haryana State.",
+        "other_conditions": [
+            "His/her close relative such as parents, sons, son’s son are not supporting him.",
+            "Medical Certificate with disability of 60% or more issued by the Civil Surgeon.",
+            "Exclusion: Income received or accrued from accumulated earnings, including Provident Funds, Annuities from commercial banks, financial institutions, or insurance, is considered as 'Pension' for Social Security Benefit and makes the applicant ineligible."
+        ]
+    },
+    "required_documents": [
+        "Age Proof (Any one: Birth Certificate (issued by Municipal Committee/Corporation/Govt. Hospital), School Certificate showing date of birth (5th, 8th or 10th class issued by School education board/Govt./Private education institutions), Voter Card (issued by Election Department, Haryana), Voter list showing name and photograph (issued by Election Department, Haryana). If none, a medical examination conducted by a team of two doctors in the civil hospital of the district, arranged by the District Social Welfare Officer, to assess age.)",
+        "Residential Proof (Any one self-attested document issued prior to 15 years: Ration Card, Voter Card, Voter List. In case none is available, a self-declaration along with any other documentary proof which will be verified by the District Social Welfare Officer.)",
+        "Aadhaar Card (Optional)",
+        "Saving Bank Account details of the applicant with a photocopy of the passbook.",
+        "Family I.d."
+    ],
+    "benefits": {
+        "type": "Financial Aid (Pension)",
+        "amount": "Rs. 3000 per month",
+        "description": "A monthly pension amount of Rs. 3000 is provided to eligible beneficiaries, effective from January 1, 2024."
+    },
+    "application_process": [
+        "Applications can be processed through the Antyodaya-Saral portal or Atal Seva Kendra (CSC) centers.",
+        "Government Charges: No Fee.",
+        "Kendra Service Charges: Rs. 30.",
+        "Atal Seva Kendra (CSC) Service Charges: Rs. 30.",
+        "Right to Service (RTS) Time Limit: 60 Days."
+    ],
+    "official_website": "https://saral.haryana.gov.in"
+}
